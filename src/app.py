@@ -80,6 +80,7 @@ def actualizar_curso(matricula):
                 return jsonify({'mensaje': "Alumno no encontrado.", 'exito': False})
         except Exception as ex:
             return jsonify({'mensaje': "Error {0} ".format(ex), 'exito': False})
+        
 @app.route('/alumnos/<matricula>', methods=['DELETE'])
 def eliminar_curso(matricula):
     try:
