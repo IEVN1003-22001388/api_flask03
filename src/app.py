@@ -8,6 +8,7 @@ app = Flask(__name__)
 CORS(app, resources={r"/alumnos/*": {'origins': 'http://localhost:4200'}})
 conexion = MySQL(app)
 
+
 @app.route('/alumnos', methods=['GET'])
 def listar_alumnos():
     try:
